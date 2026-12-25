@@ -1,0 +1,100 @@
+
+Filename: test_data/_JIC7792.ARW
+Timestamp: Sat Nov  1 11:45:50 2025
+Camera: Sony ILCE-6700 ID: 0x18a
+Normalized Make/Model: =Sony/ILCE-6700= CamMaker ID: 63
+Body#: 01375531
+EXIF:
+	MinFocal: 56.0 mm
+	MaxFocal: 56.0 mm
+	MaxAp @MinFocal: f/1.4
+	MaxAp @MaxFocal: f/1.4
+	CurFocal: 56.0 mm
+	MaxAperture @CurFocal: f/1.4
+	FocalLengthIn35mmFormat: 84 mm
+	LensMake: 
+	Lens: 56mm F1.4 DC DN | Contemporary 018
+
+
+Makernotes:
+	DriveMode: -1
+	FocusMode: 3
+	MeteringMode: -1
+	AFPoint: -1
+	ExposureMode: 7
+	ExposureProgram: 1
+	ImageStabilization: 1
+	Lens: 
+	LensFormat: 1, 	LensMount: 40, 	FocalType: 0, Undefined
+	LensFeatures_pre: 
+	LensFeatures_suf: 
+	MinFocal: 56.0 mm
+	MaxFocal: 0.0 mm
+	MaxAp @MinFocal: f/1.4
+	MaxAp @MaxFocal: f/0.0
+	MinAp @MinFocal: f/0.0
+	MinAp @MaxFocal: f/0.0
+	MaxAp: f/0.0
+	MinAp: f/0.0
+	CurFocal: 0.0 mm
+	CurAp: f/0.0
+	MaxAp @CurFocal: f/0.0
+	MinAp @CurFocal: f/0.0
+	TeleconverterID: 0
+	Teleconverter: 
+	AdapterID: 0
+	Adapter: 
+	AttachmentID: 0
+	Attachment: 
+
+ISO speed: 100
+real ISO speed: 100
+Shutter: 1/1250.0
+Aperture: f/1.8
+Focal length: 56.0 mm
+Ambient temperature:  40.00° C
+Flash exposure compensation: 0.00 EV
+Embedded ICC profile: no
+Number of raw images: 1
+Thumb size:  6192 x 4128
+Full size:   6656 x 4608
+Raw inset, width x height: 6192 x 4128 left: 26 top: 20
+Image size:  6656 x 4608
+Output size: 6656 x 4608
+Image flip: 0
+Raw colors: 3
+Filter pattern: RGGBRGGBRGGBRGGB
+black: 512
+Highlight linearity limits: 15360 15360 15360 15360
+Makernotes WB data:               coeffs                  EVs
+  As shot                   2909 1024 1529 1024    1.51  0.00  0.58  0.00
+  Daylight                  2681 1024 1668 1024    1.39  0.00  0.70  0.00
+  Tungsten (Incandescent)   1622 1024 3012 1024    0.66  0.00  1.56  0.00
+  Flash                     2907 1024 1491 1024    1.51  0.00  0.54  0.00
+  Cloudy                    2909 1024 1529 1024    1.51  0.00  0.58  0.00
+  Shade                     3179 1024 1352 1024    1.63  0.00  0.40  0.00
+  Daylight Fluorescent      2967 1024 1533 1024    1.53  0.00  0.58  0.00
+  Day White Fluorescent     2668 1024 1648 1024    1.38  0.00  0.69  0.00
+  Cool White Fluorescent    2467 1024 2254 1024    1.27  0.00  1.14  0.00
+  Warm White Fluorescent    1888 1024 2941 1024    0.88  0.00  1.52  0.00
+  Illuminant A              1622 1024 3012 1024    0.66  0.00  1.56  0.00
+  D65                       2668 1024 1648 1024    1.38  0.00  0.69  0.00
+  ISO Studio Tungsten       1876 1024 2493 1024    0.87  0.00  1.28  0.00
+  Camera Auto               2703 1024 1647 1024    1.40  0.00  0.69  0.00
+
+Camera2RGB matrix (mode: 1):
+1.8200	-0.7267	-0.0934
+-0.1676	1.7043	-0.5367
+0.0009	-0.4043	1.4034
+
+XYZ->CamRGB matrix:
+0.5991	-0.1456	-0.0455
+-0.4764	1.2135	0.2980
+-0.0707	0.1425	0.6701
+
+Color Correction Matrix:
+0.8887	0.1582	-0.0469
+0.1494	1.0322	-0.1816
+0.0498	-0.0234	0.9736
+
+Derived D65 multipliers: 2.671762 0.921517 1.242349

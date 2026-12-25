@@ -1,0 +1,12 @@
+
+Filename: test_data/_JIC7790.ARW
+Timestamp: Sat Nov  1 11:45:48 2025
+Camera: Sony ILCE-6700
+ISO speed: 100
+Shutter: 1/2000.0 sec
+Aperture: f/1.8
+Focal length: 56.0 mm
+Embedded ICC profile: no
+Number of raw images: 0
+Thumb size:  1616 x 1080
+Full size:   6192 x 4128

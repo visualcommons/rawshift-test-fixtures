@@ -1,0 +1,11 @@
+{
+  "source_url": "https://raw.pixls.us/getfile.php/4264/nice/Apple%20-%20iPhone%2012%20Pro%20-%208bit%20(4:3).DNG",
+  "author": "raw.pixls.us contributor",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved_at": "2026-12-25T04:01:59Z",
+  "sha256": "e060a988f6a73784e0ef24afe61ab8d00158ae3c45a6675f0d1992ba2e22eb21",
+  "size": 29194632,
+  "source_sha256": "e91e77a4533ed7cce551d83330676ea5c47dd5e55fb38adda7819366afdbdfc2",
+  "modifications": "Removed GPS and XMP metadata with exiftool 13.70; image data unchanged"
+}

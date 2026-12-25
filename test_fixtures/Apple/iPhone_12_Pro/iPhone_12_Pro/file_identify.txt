@@ -1,0 +1,1 @@
+test_data/Apple/iPhone_12_Pro/iPhone_12_Pro.DNG: image/tiff; charset=binary

@@ -1,0 +1,5 @@
+# Binary image files are not committed to git.
+# They exist locally for pack.sh and are distributed via GitHub Release assets.
+test_data/
+
+.DS_Store

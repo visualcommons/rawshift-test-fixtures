@@ -1,0 +1,1 @@
+test_data/SONY/ILCE-6700/_JIC7792.ARW: image/tiff; charset=binary

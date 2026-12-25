@@ -1,0 +1,68 @@
+{
+  "file_name": "_JIC7790.ARW",
+  "file_size": 41054208,
+  "structure": {
+    "byte_order": "LE",
+    "is_big_tiff": false,
+    "ifd_count": 3
+  },
+  "primary_raw_frame": {
+    "width": 6656,
+    "height": 4608,
+    "bit_depth": 14,
+    "compression": 7,
+    "photometric_interp": 32803,
+    "cfa_pattern": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "cfa_pattern_dim": [
+      2,
+      2
+    ]
+  },
+  "strip_data": {
+    "strip_offsets": [
+      6582272
+    ],
+    "strip_byte_counts": [
+      34469184
+    ]
+  },
+  "tile_data": {
+    "tile_width": 512,
+    "tile_length": 512
+  },
+  "camera_info": {
+    "make": "SONY",
+    "model": "ILCE-6700",
+    "raw_file_type": "Sony Lossless Compressed RAW 2"
+  },
+  "crop_info": {
+    "default_crop_origin": [
+      26,
+      20
+    ],
+    "default_crop_size": [
+      6192,
+      4128
+    ]
+  },
+  "levels": {
+    "black_level": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "white_level": 16383
+  },
+  "decoded": {
+    "decoder": "LibRaw 0.22.2",
+    "width": 6656,
+    "height": 4608,
+    "sha256_u16le": "1d928d9027817590f21cba5f7a25407ba94b4e0719434b8c1559b21d9b427062"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "devices": {
+    "apple-iphone-12-pro": {
+      "make": "Apple",
+      "model": "iPhone_12_Pro",
+      "version": 1,
+      "formats": [
+        "dng"
+      ],
+      "files": [
+        "iPhone_12_Pro.DNG"
+      ]
+    },
+    "sony-ilce-6700": {
+      "make": "SONY",
+      "model": "ILCE-6700",
+      "version": 2,
+      "formats": [
+        "arw"
+      ],
+      "files": [
+        "_JIC7790.ARW",
+        "_JIC7792.ARW"
+      ]
+    },
+    "sony-ilce-7m4": {
+      "make": "SONY",
+      "model": "ILCE-7M4",
+      "version": 1,
+      "formats": [
+        "arw"
+      ],
+      "files": [
+        "ILCE-7M4_DSC06678.ARW",
+        "ILCE-7M4_DSC06681.ARW"
+      ]
+    }
+  }
+}

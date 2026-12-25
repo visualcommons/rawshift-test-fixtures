@@ -1,0 +1,65 @@
+{
+  "file_name": "ILCE-7M4_DSC06681.ARW",
+  "file_size": 19636224,
+  "structure": {
+    "byte_order": "LE",
+    "is_big_tiff": false,
+    "ifd_count": 3
+  },
+  "primary_raw_frame": {
+    "width": 4736,
+    "height": 3132,
+    "bit_depth": 14,
+    "compression": 32767,
+    "photometric_interp": 32803,
+    "cfa_pattern": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "cfa_pattern_dim": [
+      2,
+      2
+    ]
+  },
+  "strip_data": {
+    "strip_offsets": [
+      4800512
+    ],
+    "strip_byte_counts": [
+      14833152
+    ]
+  },
+  "tile_data": null,
+  "camera_info": {
+    "make": "SONY",
+    "model": "ILCE-7M4",
+    "raw_file_type": "Sony Compressed RAW"
+  },
+  "crop_info": {
+    "default_crop_origin": [
+      44,
+      30
+    ],
+    "default_crop_size": [
+      4608,
+      3072
+    ]
+  },
+  "levels": {
+    "black_level": [
+      512,
+      512,
+      512,
+      512
+    ],
+    "white_level": 16383
+  },
+  "decoded": {
+    "decoder": "LibRaw 0.22.2",
+    "width": 4736,
+    "height": 3132,
+    "sha256_u16le": "7479c2149b69c98e48059bb791fe95ddbf5493741c4c2384e2b6641dfdb7961e"
+  }
+}

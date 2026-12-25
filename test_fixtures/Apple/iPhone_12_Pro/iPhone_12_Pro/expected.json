@@ -1,0 +1,37 @@
+{
+  "file_name": "iPhone_12_Pro.DNG",
+  "file_size": 29194632,
+  "structure": {
+    "byte_order": "BE",
+    "is_big_tiff": false,
+    "ifd_count": 1
+  },
+  "primary_raw_frame": {
+    "width": 4032,
+    "height": 3024,
+    "bit_depth": 12,
+    "compression": 7,
+    "photometric_interp": 34892,
+    "cfa_pattern": null,
+    "cfa_pattern_dim": null
+  },
+  "strip_data": null,
+  "tile_data": {
+    "tile_width": 504,
+    "tile_length": 378
+  },
+  "camera_info": {
+    "make": "Apple",
+    "model": "iPhone 12 Pro",
+    "raw_file_type": null
+  },
+  "crop_info": null,
+  "levels": {
+    "black_level": [
+      0,
+      0,
+      0
+    ],
+    "white_level": 65535
+  }
+}
