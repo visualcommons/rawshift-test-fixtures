@@ -9,7 +9,17 @@
       ],
       "files": [
         "iPhone_12_Pro.DNG"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "93f07fad6a87d19bcc66363a7fd80a010ee4b893f2852600f64f99f495b9affb",
+          "size": 28660530,
+          "files": [
+            "iPhone_12_Pro.DNG"
+          ]
+        }
+      }
     },
     "sony-ilce-6700": {
       "make": "SONY",
@@ -21,7 +31,18 @@
       "files": [
         "_JIC7790.ARW",
         "_JIC7792.ARW"
-      ]
+      ],
+      "releases": {
+        "2": {
+          "status": "active",
+          "sha256": "63fa052fd506ac649d5d8f35325b9e4a17b81251b5019298096d47b082754ab8",
+          "size": 76753612,
+          "files": [
+            "_JIC7790.ARW",
+            "_JIC7792.ARW"
+          ]
+        }
+      }
     },
     "sony-ilce-7m4": {
       "make": "SONY",
@@ -33,7 +54,18 @@
       "files": [
         "ILCE-7M4_DSC06678.ARW",
         "ILCE-7M4_DSC06681.ARW"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "1757fb038ecbac3dfd00477087046adc48e2e28c01c5caadaf6f5191b2851c73",
+          "size": 47679042,
+          "files": [
+            "ILCE-7M4_DSC06678.ARW",
+            "ILCE-7M4_DSC06681.ARW"
+          ]
+        }
+      }
     }
   }
 }
