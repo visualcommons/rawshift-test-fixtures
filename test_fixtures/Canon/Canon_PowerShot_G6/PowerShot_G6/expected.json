@@ -1,0 +1,41 @@
+{
+  "file_name": "PowerShot_G6.CRW",
+  "file_size": 8052032,
+  "structure": {
+    "byte_order": "LE",
+    "is_big_tiff": false,
+    "ifd_count": 0
+  },
+  "primary_raw_frame": {
+    "width": 3160,
+    "height": 2344,
+    "bit_depth": 12,
+    "compression": 0,
+    "photometric_interp": 32803,
+    "cfa_pattern": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "cfa_pattern_dim": [
+      2,
+      2
+    ]
+  },
+  "strip_data": null,
+  "tile_data": null,
+  "camera_info": {
+    "make": "Canon",
+    "model": "Canon PowerShot G6",
+    "raw_file_type": null
+  },
+  "crop_info": null,
+  "levels": null,
+  "decoded": {
+    "decoder": "LibRaw 0.22.3",
+    "width": 3160,
+    "height": 2344,
+    "sha256_u16le": "17804ed2ff64873e7d24ca06c58a4c8d095aad1907affb938ebcd12b618fa7ac"
+  }
+}

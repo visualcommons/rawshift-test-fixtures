@@ -66,6 +66,171 @@
           ]
         }
       }
+    },
+    "canon-canon-eos-10d": {
+      "make": "Canon",
+      "model": "Canon_EOS_10D",
+      "version": 1,
+      "formats": [
+        "crw"
+      ],
+      "files": [
+        "EOS_10D_table2.CRW"
+      ]
+    },
+    "canon-canon-eos-5d-mark-ii": {
+      "make": "Canon",
+      "model": "Canon_EOS_5D_Mark_II",
+      "version": 1,
+      "formats": [
+        "cr2"
+      ],
+      "files": [
+        "EOS_5D_Mark_II_RAW.CR2",
+        "EOS_5D_Mark_II_sRAW1.CR2"
+      ]
+    },
+    "canon-canon-eos-80d": {
+      "make": "Canon",
+      "model": "Canon_EOS_80D",
+      "version": 1,
+      "formats": [
+        "cr2"
+      ],
+      "files": [
+        "EOS_80D_RAW.CR2"
+      ]
+    },
+    "canon-canon-eos-d30": {
+      "make": "Canon",
+      "model": "Canon_EOS_D30",
+      "version": 1,
+      "formats": [
+        "crw"
+      ],
+      "files": [
+        "EOS_D30.CRW"
+      ]
+    },
+    "canon-canon-eos-m50": {
+      "make": "Canon",
+      "model": "Canon_EOS_M50",
+      "version": 1,
+      "formats": [
+        "cr3"
+      ],
+      "files": [
+        "EOS_M50_CRAW.CR3",
+        "EOS_M50_RAW.CR3"
+      ]
+    },
+    "canon-canon-eos-r6": {
+      "make": "Canon",
+      "model": "Canon_EOS_R6",
+      "version": 1,
+      "formats": [
+        "cr3"
+      ],
+      "files": [
+        "EOS_R6_CRAW_crop.CR3",
+        "EOS_R6_RAW.CR3"
+      ]
+    },
+    "canon-canon-powershot-g5": {
+      "make": "Canon",
+      "model": "Canon_PowerShot_G5",
+      "version": 1,
+      "formats": [
+        "crw"
+      ],
+      "files": [
+        "PowerShot_G5.CRW"
+      ]
+    },
+    "canon-canon-powershot-g6": {
+      "make": "Canon",
+      "model": "Canon_PowerShot_G6",
+      "version": 1,
+      "formats": [
+        "crw"
+      ],
+      "files": [
+        "PowerShot_G6.CRW"
+      ]
+    },
+    "fujifilm-x-a1": {
+      "make": "FUJIFILM",
+      "model": "X-A1",
+      "version": 1,
+      "formats": [
+        "raf"
+      ],
+      "files": [
+        "X-A1_12bit_uncompressed.RAF"
+      ]
+    },
+    "fujifilm-x-t2": {
+      "make": "FUJIFILM",
+      "model": "X-T2",
+      "version": 1,
+      "formats": [
+        "raf"
+      ],
+      "files": [
+        "X-T2_lossless.RAF",
+        "X-T2_uncompressed.RAF"
+      ]
+    },
+    "fujifilm-x-t4": {
+      "make": "FUJIFILM",
+      "model": "X-T4",
+      "version": 1,
+      "formats": [
+        "raf"
+      ],
+      "files": [
+        "X-T4_lossless.RAF",
+        "X-T4_lossy.RAF"
+      ]
+    },
+    "nikon-corporation-nikon-d300": {
+      "make": "NIKON_CORPORATION",
+      "model": "NIKON_D300",
+      "version": 1,
+      "formats": [
+        "nef"
+      ],
+      "files": [
+        "D300_12bit_lossless.NEF",
+        "D300_12bit_lossy.NEF",
+        "D300_12bit_uncompressed.NEF",
+        "D300_14bit_lossless.NEF",
+        "D300_14bit_lossy.NEF",
+        "D300_14bit_uncompressed.NEF"
+      ]
+    },
+    "nikon-corporation-nikon-z-6": {
+      "make": "NIKON_CORPORATION",
+      "model": "NIKON_Z_6",
+      "version": 1,
+      "formats": [
+        "nef"
+      ],
+      "files": [
+        "Z_6_14bit_lossless.NEF",
+        "Z_6_14bit_uncompressed.NEF"
+      ]
+    },
+    "samsung-sm-s901e": {
+      "make": "samsung",
+      "model": "SM-S901E",
+      "version": 1,
+      "formats": [
+        "dng"
+      ],
+      "files": [
+        "SM-S901E_JXL.DNG"
+      ]
     }
   }
 }

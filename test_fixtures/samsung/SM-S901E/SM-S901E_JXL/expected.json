@@ -1,0 +1,25 @@
+{
+  "file_name": "SM-S901E_JXL.DNG",
+  "file_size": 42970819,
+  "structure": {
+    "byte_order": "LE",
+    "is_big_tiff": false,
+    "ifd_count": 2
+  },
+  "primary_raw_frame": {
+    "width": 4000,
+    "height": 3000,
+    "bit_depth": 16,
+    "compression": 52546,
+    "photometric_interp": 34892
+  },
+  "strip_data": null,
+  "tile_data": null,
+  "camera_info": {
+    "make": "samsung",
+    "model": "SM-S901E",
+    "raw_file_type": null
+  },
+  "crop_info": null,
+  "levels": null
+}

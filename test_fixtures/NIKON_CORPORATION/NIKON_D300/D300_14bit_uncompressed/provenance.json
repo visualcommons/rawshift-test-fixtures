@@ -1,0 +1,11 @@
+{
+  "source_url": "https://raw.pixls.us/getfile.php/926/nice/Nikon%20-%20D300%20-%2014bit%2014bit%20uncompressed%20(3:2).NEF",
+  "author": "raw.pixls.us contributor",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved_at": "2026-12-26T18:39:40Z",
+  "sha256": "590b4ba768ddf7446cc007db941a61bb9b18133eea3309dd68b77b0d841cf208",
+  "size": 25667694,
+  "source_sha256": "0261523d0ab4694df0219404eb08af5db04697a05e85718e7f7bd42d283205f4",
+  "modifications": "Removed GPS, owner and artist metadata with exiftool 13.70; image data unchanged"
+}

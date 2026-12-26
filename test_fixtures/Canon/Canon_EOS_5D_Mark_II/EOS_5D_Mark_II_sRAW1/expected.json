@@ -1,0 +1,32 @@
+{
+  "file_name": "EOS_5D_Mark_II_sRAW1.CR2",
+  "file_size": 15060190,
+  "structure": {
+    "byte_order": "LE",
+    "is_big_tiff": false,
+    "ifd_count": 4
+  },
+  "primary_raw_frame": {
+    "width": 3866,
+    "height": 2574,
+    "bit_depth": 15,
+    "compression": 6,
+    "photometric_interp": 32803
+  },
+  "strip_data": {
+    "strip_offsets": [
+      58272
+    ],
+    "strip_byte_counts": [
+      12487543
+    ]
+  },
+  "tile_data": null,
+  "camera_info": {
+    "make": "Canon",
+    "model": "Canon EOS 5D Mark II",
+    "raw_file_type": null
+  },
+  "crop_info": null,
+  "levels": null
+}

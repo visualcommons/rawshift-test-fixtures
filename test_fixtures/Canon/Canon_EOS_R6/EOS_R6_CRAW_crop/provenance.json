@@ -1,0 +1,11 @@
+{
+  "source_url": "https://raw.pixls.us/getfile.php/4659/nice/Canon%20-%20EOS%20R6%20-%203:2.CR3",
+  "author": "raw.pixls.us contributor",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved_at": "2026-12-26T18:40:40Z",
+  "sha256": "089e624cb019c9aeeabd37a88c8b9b239b4ae989a5005b9ac6860b2d5f638aa5",
+  "size": 5269788,
+  "source_sha256": "74abb0a113d075ad9887a058082f40dd2a938c4813a08474d82356f11a027778",
+  "modifications": "Removed GPS, owner and artist metadata with exiftool 13.70; image data unchanged"
+}

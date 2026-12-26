@@ -1,0 +1,1 @@
+test_data/Canon/Canon_EOS_5D_Mark_II/EOS_5D_Mark_II_RAW.CR2: image/x-canon-cr2; charset=binary

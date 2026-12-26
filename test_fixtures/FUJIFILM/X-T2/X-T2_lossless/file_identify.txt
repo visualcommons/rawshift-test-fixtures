@@ -1,0 +1,1 @@
+test_data/FUJIFILM/X-T2/X-T2_lossless.RAF: image/x-fuji-raf; charset=binary

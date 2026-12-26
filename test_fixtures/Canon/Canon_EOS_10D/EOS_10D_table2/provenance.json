@@ -1,0 +1,11 @@
+{
+  "source_url": "https://raw.pixls.us/getfile.php/3164/nice/Canon%20-%20EOS%2010D%20-%20RAW%20(3:2).crw",
+  "author": "raw.pixls.us contributor",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved_at": "2026-12-26T18:40:12Z",
+  "sha256": "07f8431f30498a0d1fc92518949543ce870b6660b17e0d5c45ed3393656eb1cc",
+  "size": 10822040,
+  "source_sha256": "e879c94afdc64dabc88b01ce2d02628aa225259303ec71dd61f7fb0322bfea2d",
+  "modifications": "Removed GPS, owner and artist metadata with exiftool 13.70; image data unchanged"
+}

@@ -1,0 +1,41 @@
+{
+  "file_name": "EOS_10D_table2.CRW",
+  "file_size": 10822040,
+  "structure": {
+    "byte_order": "LE",
+    "is_big_tiff": false,
+    "ifd_count": 0
+  },
+  "primary_raw_frame": {
+    "width": 3152,
+    "height": 2068,
+    "bit_depth": 12,
+    "compression": 0,
+    "photometric_interp": 32803,
+    "cfa_pattern": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "cfa_pattern_dim": [
+      2,
+      2
+    ]
+  },
+  "strip_data": null,
+  "tile_data": null,
+  "camera_info": {
+    "make": "Canon",
+    "model": "Canon EOS 10D",
+    "raw_file_type": null
+  },
+  "crop_info": null,
+  "levels": null,
+  "decoded": {
+    "decoder": "LibRaw 0.22.3",
+    "width": 3152,
+    "height": 2068,
+    "sha256_u16le": "25d8c540bace7ae9b92ab631fae3c4effee9625e388af600cdf60894764d3f92"
+  }
+}

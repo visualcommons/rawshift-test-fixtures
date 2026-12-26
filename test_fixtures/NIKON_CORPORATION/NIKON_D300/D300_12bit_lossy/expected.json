@@ -1,0 +1,48 @@
+{
+  "file_name": "D300_12bit_lossy.NEF",
+  "file_size": 9132742,
+  "structure": {
+    "byte_order": "BE",
+    "is_big_tiff": false,
+    "ifd_count": 3
+  },
+  "primary_raw_frame": {
+    "width": 4352,
+    "height": 2868,
+    "bit_depth": 12,
+    "compression": 34713,
+    "photometric_interp": 32803,
+    "cfa_pattern": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "cfa_pattern_dim": [
+      2,
+      2
+    ]
+  },
+  "strip_data": {
+    "strip_offsets": [
+      641940
+    ],
+    "strip_byte_counts": [
+      8433201
+    ]
+  },
+  "tile_data": null,
+  "camera_info": {
+    "make": "NIKON CORPORATION",
+    "model": "NIKON D300",
+    "raw_file_type": null
+  },
+  "crop_info": null,
+  "levels": null,
+  "decoded": {
+    "decoder": "LibRaw 0.22.3",
+    "width": 4352,
+    "height": 2868,
+    "sha256_u16le": "643c8fd0bca817c083457b9894145c6897ae615700db42c204a70da5e6781d1a"
+  }
+}

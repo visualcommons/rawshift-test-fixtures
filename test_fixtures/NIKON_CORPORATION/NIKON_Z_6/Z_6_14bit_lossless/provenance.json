@@ -1,0 +1,11 @@
+{
+  "source_url": "https://raw.pixls.us/getfile.php/3582/nice/Nikon%20-%20Z%206%20-%2014bit%2014bit%20lossless%20compressed%20(3:2).NEF",
+  "author": "raw.pixls.us contributor",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved_at": "2026-12-26T18:40:25Z",
+  "sha256": "60f97a4d321aa87f93acf3ece6826419cbea3d1208ae23ebc38f59c68690eb26",
+  "size": 30162822,
+  "source_sha256": "c079345fc93f53a4f0d322f8ddaae505f920c36015f25b58befccaa61db1af31",
+  "modifications": "Removed GPS, owner and artist metadata with exiftool 13.70; image data unchanged"
+}

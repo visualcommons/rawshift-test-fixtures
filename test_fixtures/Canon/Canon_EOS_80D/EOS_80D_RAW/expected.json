@@ -1,0 +1,48 @@
+{
+  "file_name": "EOS_80D_RAW.CR2",
+  "file_size": 36487368,
+  "structure": {
+    "byte_order": "LE",
+    "is_big_tiff": false,
+    "ifd_count": 4
+  },
+  "primary_raw_frame": {
+    "width": 6288,
+    "height": 4056,
+    "bit_depth": 14,
+    "compression": 6,
+    "photometric_interp": 32803,
+    "cfa_pattern": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "cfa_pattern_dim": [
+      2,
+      2
+    ]
+  },
+  "strip_data": {
+    "strip_offsets": [
+      72308
+    ],
+    "strip_byte_counts": [
+      30150834
+    ]
+  },
+  "tile_data": null,
+  "camera_info": {
+    "make": "Canon",
+    "model": "Canon EOS 80D",
+    "raw_file_type": null
+  },
+  "crop_info": null,
+  "levels": null,
+  "decoded": {
+    "decoder": "LibRaw 0.22.3",
+    "width": 6288,
+    "height": 4056,
+    "sha256_u16le": "e134ed67fe75e7976d6236f778d6b28cde3c80de7e9264e1ba684846f99fad27"
+  }
+}

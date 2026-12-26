@@ -1,0 +1,41 @@
+{
+  "file_name": "EOS_M50_CRAW.CR3",
+  "file_size": 14849437,
+  "structure": {
+    "byte_order": "LE",
+    "is_big_tiff": false,
+    "ifd_count": 0
+  },
+  "primary_raw_frame": {
+    "width": 6288,
+    "height": 4056,
+    "bit_depth": 14,
+    "compression": 0,
+    "photometric_interp": 32803,
+    "cfa_pattern": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "cfa_pattern_dim": [
+      2,
+      2
+    ]
+  },
+  "strip_data": null,
+  "tile_data": null,
+  "camera_info": {
+    "make": "Canon",
+    "model": "Canon EOS M50",
+    "raw_file_type": null
+  },
+  "crop_info": null,
+  "levels": null,
+  "decoded": {
+    "decoder": "LibRaw 0.22.3",
+    "width": 6288,
+    "height": 4056,
+    "sha256_u16le": "94182070598aa7c84cab9ce21b44379480c8a882365843979913a5534347d150"
+  }
+}

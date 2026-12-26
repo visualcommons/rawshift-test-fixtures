@@ -233,7 +233,13 @@ then manually reviewed.
 - `camera_info`: from `Make`/`Model`
 
 **Manual fields** (set to `null` by generator — must fill in):
-- `ifd_count`: count of IFDs in the TIFF chain (inspect with a hex editor or parser)
+- `ifd_count`: how many IFDs and SubIFDs a TIFF-based file has, without the EXIF, GPS, and maker
+  note ones. 0 for CRW, CR3, and RAF, which are not TIFF
+
+**Files that are not TIFF, or keep a preview in IFD 0:** set `primary_raw_frame` to the sensor frame
+an independent decoder reports, borders included, instead of the exiftool values. `compression` is
+the raw IFD's own tag, or 0 where the format has none. X-Trans sensors have no `cfa_pattern`, since
+their pattern is 6x6.
 
 Files with `"_generated": true` have not been manually verified.
 

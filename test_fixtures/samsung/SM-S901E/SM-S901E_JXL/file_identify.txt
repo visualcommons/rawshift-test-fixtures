@@ -1,0 +1,1 @@
+test_data/samsung/SM-S901E/SM-S901E_JXL.DNG: image/tiff; charset=binary

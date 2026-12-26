@@ -1,0 +1,1 @@
+test_data/Canon/Canon_EOS_R6/EOS_R6_RAW.CR3: application/octet-stream; charset=binary

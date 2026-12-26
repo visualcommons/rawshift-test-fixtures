@@ -1,0 +1,11 @@
+{
+  "source_url": "https://raw.pixls.us/getfile.php/7783/nice/Samsung%20-%20SM-S901E%20-%204:3.dng",
+  "author": "raw.pixls.us contributor",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved_at": "2026-12-26T18:41:16Z",
+  "sha256": "f65674147737f304ed2c817e88c1eb8fb734a03cf45812d6d54a8a7873e19835",
+  "size": 42970819,
+  "source_sha256": "8f0ddc0a672503a840995a6901b16d3650f4c41b8c775e66a553b30222a69864",
+  "modifications": "Removed GPS, owner and artist metadata with exiftool 13.70; image data unchanged"
+}

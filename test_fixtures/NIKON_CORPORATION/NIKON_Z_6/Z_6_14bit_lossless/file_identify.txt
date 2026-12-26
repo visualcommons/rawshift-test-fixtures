@@ -1,0 +1,1 @@
+test_data/NIKON_CORPORATION/NIKON_Z_6/Z_6_14bit_lossless.NEF: image/tiff; charset=binary

@@ -1,0 +1,11 @@
+{
+  "source_url": "https://raw.pixls.us/getfile.php/1294/nice/Canon%20-%20EOS%2080D%20-%20RAW%20(3:2).CR2",
+  "author": "raw.pixls.us contributor",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved_at": "2026-12-26T18:40:16Z",
+  "sha256": "c034db2f1304e6b4652b73a04632783417c0416ab9ed8a086a0aa4588a4767e7",
+  "size": 36487368,
+  "source_sha256": "8f28465cee09844ffad95dbd3ec91923717a329c5ec4f3f405f5b4fce83aaea3",
+  "modifications": "Removed GPS, owner and artist metadata with exiftool 13.70, and zeroed a leftover copy of the name in the Canon custom-function data; image data unchanged"
+}

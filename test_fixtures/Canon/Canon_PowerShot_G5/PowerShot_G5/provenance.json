@@ -1,0 +1,11 @@
+{
+  "source_url": "https://raw.pixls.us/getfile.php/1746/nice/Canon%20-%20PowerShot%20G5%20-%20RAW%20(4:3).CRW",
+  "author": "raw.pixls.us contributor",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved_at": "2026-12-26T18:40:09Z",
+  "sha256": "48cbb0f3e41dd15d8ac718c6888933e0aa5df83904269d8a8e0e8af484fe717b",
+  "size": 4894440,
+  "source_sha256": "bb084223d714871b99de4f549eaf00513e30a7080feeead700252c2008060196",
+  "modifications": "Removed GPS, owner and artist metadata with exiftool 13.70; image data unchanged"
+}

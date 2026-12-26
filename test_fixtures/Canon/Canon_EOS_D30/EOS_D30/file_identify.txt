@@ -1,0 +1,1 @@
+test_data/Canon/Canon_EOS_D30/EOS_D30.CRW: image/x-canon-crw; charset=binary

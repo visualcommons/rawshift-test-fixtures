@@ -1,0 +1,41 @@
+{
+  "file_name": "PowerShot_G5.CRW",
+  "file_size": 4894440,
+  "structure": {
+    "byte_order": "LE",
+    "is_big_tiff": false,
+    "ifd_count": 0
+  },
+  "primary_raw_frame": {
+    "width": 2672,
+    "height": 1968,
+    "bit_depth": 12,
+    "compression": 0,
+    "photometric_interp": 32803,
+    "cfa_pattern": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "cfa_pattern_dim": [
+      2,
+      2
+    ]
+  },
+  "strip_data": null,
+  "tile_data": null,
+  "camera_info": {
+    "make": "Canon",
+    "model": "Canon PowerShot G5",
+    "raw_file_type": null
+  },
+  "crop_info": null,
+  "levels": null,
+  "decoded": {
+    "decoder": "LibRaw 0.22.3",
+    "width": 2672,
+    "height": 1968,
+    "sha256_u16le": "73f0c736fde26d076bedd648078d335fb3cef5e125e783af31beb5b65c1ba4a8"
+  }
+}

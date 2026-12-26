@@ -1,0 +1,11 @@
+{
+  "source_url": "https://raw.pixls.us/getfile.php/1593/nice/Canon%20-%20EOS%205D%20Mark%20II%20-%20RAW%20(3:2).cr2",
+  "author": "raw.pixls.us contributor",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved_at": "2026-12-26T18:39:56Z",
+  "sha256": "3a40c4decdcd0ca977bfdd222b4ce57a563dc500b4a12f3c3b52407fdf487bca",
+  "size": 26739178,
+  "source_sha256": "12b3ad6aed9fbcd19ba3bfffcd0769aa5a041d610205eee840bf4b2c420dffae",
+  "modifications": "Removed GPS, owner and artist metadata with exiftool 13.70; image data unchanged"
+}

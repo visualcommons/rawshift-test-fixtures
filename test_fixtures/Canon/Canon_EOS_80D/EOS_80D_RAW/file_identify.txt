@@ -1,0 +1,1 @@
+test_data/Canon/Canon_EOS_80D/EOS_80D_RAW.CR2: image/x-canon-cr2; charset=binary

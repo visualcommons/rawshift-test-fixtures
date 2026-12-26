@@ -1,0 +1,1 @@
+test_data/NIKON_CORPORATION/NIKON_D300/D300_12bit_uncompressed.NEF: image/tiff; charset=binary

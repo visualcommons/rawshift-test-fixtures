@@ -1,0 +1,48 @@
+{
+  "file_name": "Z_6_14bit_uncompressed.NEF",
+  "file_size": 47493014,
+  "structure": {
+    "byte_order": "LE",
+    "is_big_tiff": false,
+    "ifd_count": 6
+  },
+  "primary_raw_frame": {
+    "width": 6064,
+    "height": 4040,
+    "bit_depth": 14,
+    "compression": 34713,
+    "photometric_interp": 32803,
+    "cfa_pattern": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "cfa_pattern_dim": [
+      2,
+      2
+    ]
+  },
+  "strip_data": {
+    "strip_offsets": [
+      2207614
+    ],
+    "strip_byte_counts": [
+      42920960
+    ]
+  },
+  "tile_data": null,
+  "camera_info": {
+    "make": "NIKON CORPORATION",
+    "model": "NIKON Z 6",
+    "raw_file_type": null
+  },
+  "crop_info": null,
+  "levels": null,
+  "decoded": {
+    "decoder": "LibRaw 0.22.3",
+    "width": 6064,
+    "height": 4040,
+    "sha256_u16le": "080166252bc0b970c539fed331803b710e473d624bb963fab107753255ebe97a"
+  }
+}

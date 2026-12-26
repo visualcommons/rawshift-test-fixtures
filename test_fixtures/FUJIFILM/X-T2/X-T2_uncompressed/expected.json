@@ -1,0 +1,31 @@
+{
+  "file_name": "X-T2_uncompressed.RAF",
+  "file_size": 50515196,
+  "structure": {
+    "byte_order": "LE",
+    "is_big_tiff": false,
+    "ifd_count": 0
+  },
+  "primary_raw_frame": {
+    "width": 6160,
+    "height": 4032,
+    "bit_depth": 14,
+    "compression": 0,
+    "photometric_interp": 32803
+  },
+  "strip_data": null,
+  "tile_data": null,
+  "camera_info": {
+    "make": "FUJIFILM",
+    "model": "X-T2",
+    "raw_file_type": null
+  },
+  "crop_info": null,
+  "levels": null,
+  "decoded": {
+    "decoder": "LibRaw 0.22.3",
+    "width": 6160,
+    "height": 4032,
+    "sha256_u16le": "737874b5fbaa5b7750cfaeec0ef214a0c604a320ad6ee23703eb1e9bbb033d79"
+  }
+}

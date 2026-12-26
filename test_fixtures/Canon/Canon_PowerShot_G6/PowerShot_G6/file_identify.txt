@@ -1,0 +1,1 @@
+test_data/Canon/Canon_PowerShot_G6/PowerShot_G6.CRW: image/x-canon-crw; charset=binary

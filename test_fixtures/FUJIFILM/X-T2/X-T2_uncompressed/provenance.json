@@ -1,0 +1,11 @@
+{
+  "source_url": "https://raw.pixls.us/getfile.php/864/nice/Fujifilm%20-%20X-T2%20-%2014bit%2014bit%20uncompressed%20(3:2).RAF",
+  "author": "raw.pixls.us contributor",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "retrieved_at": "2026-12-26T18:39:58Z",
+  "sha256": "156b0f06ad77bcd02ef6b38018cb0695e19347e373d5b5bb5304f7edbd4bcbe1",
+  "size": 50515196,
+  "source_sha256": "aaa648429eeee8e1bea05fccfeeb2ea54ee7052e23db0ee02f049e5b23cecaef",
+  "modifications": "Removed GPS, owner and artist metadata with exiftool 13.70; image data unchanged"
+}

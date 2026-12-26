@@ -1,0 +1,1 @@
+test_data/Canon/Canon_EOS_M50/EOS_M50_CRAW.CR3: application/octet-stream; charset=binary

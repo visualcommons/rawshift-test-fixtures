@@ -1,0 +1,1 @@
+test_data/NIKON_CORPORATION/NIKON_D300/D300_14bit_lossy.NEF: image/tiff; charset=binary
