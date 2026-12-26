@@ -76,7 +76,17 @@
       ],
       "files": [
         "EOS_10D_table2.CRW"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "f9ad7515540fc44408523c5266eb0492c9e41440abc3f1eab0242e2219727d51",
+          "size": 10787525,
+          "files": [
+            "EOS_10D_table2.CRW"
+          ]
+        }
+      }
     },
     "canon-canon-eos-5d-mark-ii": {
       "make": "Canon",
@@ -88,7 +98,18 @@
       "files": [
         "EOS_5D_Mark_II_RAW.CR2",
         "EOS_5D_Mark_II_sRAW1.CR2"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "8da0209f6ebb3ec3da0a52ae44fe83b37cd04970d2920f393990ded45d1e9eb3",
+          "size": 41384648,
+          "files": [
+            "EOS_5D_Mark_II_RAW.CR2",
+            "EOS_5D_Mark_II_sRAW1.CR2"
+          ]
+        }
+      }
     },
     "canon-canon-eos-80d": {
       "make": "Canon",
@@ -99,7 +120,17 @@
       ],
       "files": [
         "EOS_80D_RAW.CR2"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "936e0c234b8470a1b4a661075715a4965a442e4f1df01b2331a8c8f1df8a80e2",
+          "size": 35839584,
+          "files": [
+            "EOS_80D_RAW.CR2"
+          ]
+        }
+      }
     },
     "canon-canon-eos-d30": {
       "make": "Canon",
@@ -110,7 +141,17 @@
       ],
       "files": [
         "EOS_D30.CRW"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "89ebc584b79c705d04cc7194fc8551d6da384960876cb5d0c5862bd0f5129b24",
+          "size": 2982102,
+          "files": [
+            "EOS_D30.CRW"
+          ]
+        }
+      }
     },
     "canon-canon-eos-m50": {
       "make": "Canon",
@@ -122,7 +163,18 @@
       "files": [
         "EOS_M50_CRAW.CR3",
         "EOS_M50_RAW.CR3"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "b2816dbd61a03ee12a21812ee9e59e7919760191067960479594aa5b03a722a8",
+          "size": 42837719,
+          "files": [
+            "EOS_M50_CRAW.CR3",
+            "EOS_M50_RAW.CR3"
+          ]
+        }
+      }
     },
     "canon-canon-eos-r6": {
       "make": "Canon",
@@ -134,7 +186,18 @@
       "files": [
         "EOS_R6_CRAW_crop.CR3",
         "EOS_R6_RAW.CR3"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "90cb3b3ac2017b79cf7001796522c2397ac1b7e0f6f4c2560aedb1573ed04139",
+          "size": 27746203,
+          "files": [
+            "EOS_R6_CRAW_crop.CR3",
+            "EOS_R6_RAW.CR3"
+          ]
+        }
+      }
     },
     "canon-canon-powershot-g5": {
       "make": "Canon",
@@ -145,7 +208,17 @@
       ],
       "files": [
         "PowerShot_G5.CRW"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "083896719f994b519e07f6f759fb58c08bc1282ab6d24d14e4c8bd356b273d30",
+          "size": 4868806,
+          "files": [
+            "PowerShot_G5.CRW"
+          ]
+        }
+      }
     },
     "canon-canon-powershot-g6": {
       "make": "Canon",
@@ -156,7 +229,17 @@
       ],
       "files": [
         "PowerShot_G6.CRW"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "90f175f6b7f2fb96f5555b7e22eb43cfcdf813b9899a78ed608469650084031c",
+          "size": 8026080,
+          "files": [
+            "PowerShot_G6.CRW"
+          ]
+        }
+      }
     },
     "fujifilm-x-a1": {
       "make": "FUJIFILM",
@@ -167,7 +250,17 @@
       ],
       "files": [
         "X-A1_12bit_uncompressed.RAF"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "f2ec5341677185cc8d19e4320f47be0ef10bfa9a89d4907edbce0ca66439f81c",
+          "size": 21975220,
+          "files": [
+            "X-A1_12bit_uncompressed.RAF"
+          ]
+        }
+      }
     },
     "fujifilm-x-t2": {
       "make": "FUJIFILM",
@@ -179,7 +272,18 @@
       "files": [
         "X-T2_lossless.RAF",
         "X-T2_uncompressed.RAF"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "0a65a48a273fc4345666e0eaa90fb5dead2ea66d1aadeeedc2d3aaadcad3376b",
+          "size": 62490469,
+          "files": [
+            "X-T2_lossless.RAF",
+            "X-T2_uncompressed.RAF"
+          ]
+        }
+      }
     },
     "fujifilm-x-t4": {
       "make": "FUJIFILM",
@@ -191,7 +295,18 @@
       "files": [
         "X-T4_lossless.RAF",
         "X-T4_lossy.RAF"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "06e5818fe2182977a0bd2c69d5da69866696589dd899f3e5771c3df33edbd86f",
+          "size": 54046326,
+          "files": [
+            "X-T4_lossless.RAF",
+            "X-T4_lossy.RAF"
+          ]
+        }
+      }
     },
     "nikon-corporation-nikon-d300": {
       "make": "NIKON_CORPORATION",
@@ -207,7 +322,22 @@
         "D300_14bit_lossless.NEF",
         "D300_14bit_lossy.NEF",
         "D300_14bit_uncompressed.NEF"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "8dcfee1e145cb4e808cfcfab5246f07319745cff04cbddef84afca219b3cdd4b",
+          "size": 83887835,
+          "files": [
+            "D300_12bit_lossless.NEF",
+            "D300_12bit_lossy.NEF",
+            "D300_12bit_uncompressed.NEF",
+            "D300_14bit_lossless.NEF",
+            "D300_14bit_lossy.NEF",
+            "D300_14bit_uncompressed.NEF"
+          ]
+        }
+      }
     },
     "nikon-corporation-nikon-z-6": {
       "make": "NIKON_CORPORATION",
@@ -219,7 +349,18 @@
       "files": [
         "Z_6_14bit_lossless.NEF",
         "Z_6_14bit_uncompressed.NEF"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "f8ca5f72bb7d853e96326631778a705bb343da32b2f302dea826094ee7e0f400",
+          "size": 71606612,
+          "files": [
+            "Z_6_14bit_lossless.NEF",
+            "Z_6_14bit_uncompressed.NEF"
+          ]
+        }
+      }
     },
     "samsung-sm-s901e": {
       "make": "samsung",
@@ -230,7 +371,17 @@
       ],
       "files": [
         "SM-S901E_JXL.DNG"
-      ]
+      ],
+      "releases": {
+        "1": {
+          "status": "active",
+          "sha256": "b4b1aaafd41a68e2461522febf97c035297f834bd0ce836e044b543f5e61ce25",
+          "size": 42957135,
+          "files": [
+            "SM-S901E_JXL.DNG"
+          ]
+        }
+      }
     }
   }
 }
